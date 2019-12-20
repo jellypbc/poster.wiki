@@ -21,3 +21,26 @@ And also run the webpack-dev-server:
 ```
 bin/webpack-dev-server
 ```
+
+
+
+### Docker Provisioning
+
+If you prefer to use Docker Compose, you can quickly set things up using:
+```
+$ docker-compose build
+$ docker-compose run backend yarn install
+$ docker-compose run backend ./.docker/setup.sh
+```
+
+You can run the Rails up using the following command:
+
+```
+$ docker-compose up rails
+```
+
+If you want to run Webpack Dev server as well:
+
+```
+$ docker-compose up rails webpacker
+```
