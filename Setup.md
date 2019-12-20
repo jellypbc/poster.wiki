@@ -255,7 +255,7 @@ bundle exec sidekiq
 ```
 
 
-### Docker Provisioning
+## Docker Provisioning
 (Note: this may not be currently working)
 
 If you prefer to use Docker, you can quickly set things up using:
