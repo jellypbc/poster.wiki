@@ -234,6 +234,8 @@ For environment variables, go ahead and add placeholders in your dotfiles.
 
 1. Boot up the server and be happy!
 
+## Starting the services
+
 To start the rails server
 
 ```shell
