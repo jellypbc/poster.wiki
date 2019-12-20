@@ -2,6 +2,7 @@
 
 This is an open source project to develop a sciencey writing & project tool, mainly focusing on PDF parsing and lab notebook functionality. 
 
+For setting everything up, go here: [Setup instructions](Setup)
 
 ## Contributing
 
