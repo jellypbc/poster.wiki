@@ -1,4 +1,4 @@
-To get started with this app, make sure you have Ruby (check out [https://github.com/rbenv/rbenv](rbenv)) and [https://nodejs.org/en/download/](Node)/[https://yarnpkg.com/lang/en/docs/install/#mac-stable](Yarn) set up.
+Follow these instructions for getting a local development environment set up.
 
 
 ## Mac Setup
