@@ -1,4 +1,6 @@
-Follow these instructions for getting a local development environment set up.
+Welcome! We're excited that you are interested in checking out this project and maybe hacking on it. That's great! ✨
+
+If you're looking to get set up, please follow these instructions for getting a local development environment up and running. By the end of this you should be able to run this app successfully. If not, please feel free to create an issue to bring our attention to anything missing.
 
 
 ## Mac Setup
