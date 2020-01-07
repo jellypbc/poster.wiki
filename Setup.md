@@ -177,7 +177,7 @@ For environment variables, go ahead and add placeholders in your dotfiles.
 
 1. [Add your SSH-Keys to Github](https://help.github.com/articles/generating-ssh-keys) if you haven't already.
 
-1. Clone the Experiment project.
+1. Clone the Jellyposter project.
 
     ```shell
     git clone git@github.com:jellypbc/jellyposter.git
@@ -257,24 +257,28 @@ bundle exec sidekiq
 ```
 
 
-## Docker Provisioning
-(Note: this may not be currently working)
+## Docker
 
-If you prefer to use Docker, you can quickly set things up using:
+If you prefer to use Docker, you can set things up the first time using:
 ```
 $ docker-compose build
-$ docker-compose run backend yarn install
-$ docker-compose run backend ./.docker/setup.sh
+$ docker-compose run app .docker/startup.sh
 ```
 
-You can run the Rails up using the following command:
+You can run the server and other services using the following command:
 
 ```
-$ docker-compose up rails
+$ docker-compose up
 ```
 
-If you want to run Webpack Dev server as well:
+This will start the rails server, sidekiq, webpacker, redis, postgres, grobid, and figures. If you just want to run the external services in docker, you can do so using:
 
 ```
-$ docker-compose up rails webpacker
+$ docker-compose up grobid figures
+```
+
+To run an interactive rails console on the container:
+
+```sh
+docker exec -it $( docker ps | grep jelly | awk "{print \$1}" | head -n 1 ) bin/rails c
 ```
