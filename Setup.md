@@ -180,13 +180,13 @@ For environment variables, go ahead and add placeholders in your dotfiles.
 1. Clone the Jellyposter project.
 
     ```shell
-    git clone git@github.com:jellypbc/jellyposter.git
+    git clone git@github.com:jellypbc/poster.git
     ```
 
 1. Go to the jellyposter project directory.
 
     ```shell
-    cd jellyposter
+    cd poster
     ```
 
 1. Install gems.
