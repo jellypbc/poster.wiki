@@ -48,7 +48,7 @@ For this setup, please use the most recent version of OS X. If something doesn't
 
    ```shell 
    brew install rbenv
-   rbenv install 2.5.7
+   rbenv install 2.5.8
    ```
 
 1. Set ruby version to 2.5.8
