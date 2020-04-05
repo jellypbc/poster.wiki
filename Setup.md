@@ -38,10 +38,10 @@ For this setup, please use the most recent version of OS X. If something doesn't
     brew install ruby-build
     ```
 
-1. Install ruby 2.5.7
+1. Install ruby 2.5.8
 
     ```shell
-    ruby-build 2.5.7 ~/.rubies/ruby-2.5.7
+    ruby-build 2.5.8 ~/.rubies/ruby-2.5.8
     ```
 
 1. Install rbenv
@@ -51,10 +51,10 @@ For this setup, please use the most recent version of OS X. If something doesn't
    rbenv install 2.5.7
    ```
 
-1. Set ruby version to 2.5.7
+1. Set ruby version to 2.5.8
 
     ```shell
-    rbenv global 2.5.7
+    rbenv global 2.5.8
     ```
 
 1. Install Bundler. Do not use sudo here. If stuck, ask a developer in slack.
