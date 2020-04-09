@@ -196,7 +196,7 @@ For this setup, please use Windows 10 Build 1909 and above. If something doesn't
 	sudo apt-get update
 	sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev
 	```
-	Additional info can be found [here]([https://gorails.com/setup/windows/10](https://gorails.com/setup/windows/10)).
+	Additional info can be found [here](https://gorails.com/setup/windows/10).
 5. Install rbenv
 	```shell
 	git clone https://github.com/rbenv/rbenv.git ~/.rbenv
