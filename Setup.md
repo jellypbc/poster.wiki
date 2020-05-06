@@ -172,6 +172,154 @@ tar -xvf elasticsearch-2.4.6.tar.gz
     ```
 
 For environment variables, go ahead and add placeholders in your dotfiles.
+## Linux Setup
+
+This setup was tested on Ubuntu 16.04. If something doesn't work for you, or you'd just like to know more about a particular step, feel free to ask a developer (via slack).
+
+1. Install [Homebrew](http://mxcl.github.com/homebrew/). If there are issues, you can find more detailed installation instructions [here.](https://docs.brew.sh/Installation)
+
+   ```shell
+   mkdir homebrew && curl -L https://github.com/Homebrew/brew/tarball/master | tar xz --strip 1 -C homebrew
+   ```
+
+1. Install [git](http://git-scm.com/).
+
+   ```shell
+   brew install git
+   ```
+
+1. Install [chruby](https://github.com/postmodern/chruby).
+
+   ```shell
+   brew install chruby
+   echo 'source /usr/local/opt/chruby/share/chruby/chruby.sh' >> ~/.bash_profile
+   ```
+
+1. Install [ruby-build](https://github.com/sstephenson/ruby-build).
+
+   ```shell
+   brew install ruby-build
+   ```
+
+1. Install ruby 2.5.8
+
+   ```shell
+   ruby-build 2.5.8 ~/.rubies/ruby-2.5.8
+   ```
+
+1. Install rbenv
+
+   ```shell 
+   brew install rbenv
+   rbenv install 2.5.8
+   ```
+
+1. Set ruby version to 2.5.8
+
+   ```shell
+   rbenv global 2.5.8
+   ```
+
+1. Install Bundler. Do not use sudo here. If stuck, ask a developer in slack.
+
+   ```shell
+   gem install bundler
+   ```
+
+1. Install Rails, if you don't have it already.
+
+   ```shell
+   gem install rails
+   ```
+
+1. Install the Heroku Toolbelt
+
+   ```shell
+   brew install heroku
+   ```
+
+1. Install ImageMagick for image processing.
+
+   ```shell
+   brew install ImageMagick
+   ```
+
+1. Reload your shell.
+
+   ```shell
+   source ~/.bash_profile
+   ```
+
+1. Install node. 
+
+   ```shell
+   brew install node
+   ```
+
+##### Postgres Setup
+
+More detailed instructions for what is happening during these steps can be found [here.](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-ruby-on-rails-application-on-ubuntu-18-04)
+
+1. Install [Postgres](http://www.postgresql.org/). 
+
+   ```shell
+   sudo apt update
+   sudo apt install postgresql postgresql-contribbrew install postgresql
+   ```
+
+1. Start postgres on boot:
+
+   ```shell
+   sudo -i -u postgres
+   ```
+
+1. Create a superuser with the same name as your username (referred to as "user") by following the prompts on this command.
+
+   ```shell
+   sudo -u postgres createuser -s "user" -P
+   ```
+
+1. Store your username password as an environment variable. 
+
+   ```
+   echo 'export DB_PASSWORD="YOUR_PASSWORD"' >> ~/.bashrc
+   echo 'export DB_USER="USER"' >> ~/.bashsrc
+   source ~/.bashrc
+   ```
+
+1. Initialize a postgres database.
+
+   ```shell
+   rails db:create
+   ```
+
+1. Install the Postgres gem with architecture flags enabled.
+
+   ```shell
+   env ARCHFLAGS="-arch x86_64" gem install pg
+   ```
+
+1. Install Puma gem w/ openssl options.
+
+   ```shell
+   brew install openssl
+   brew link --force openssl
+   gem install puma -- --with-cppflags=-I/usr/local/opt/openssl/include
+   ```
+
+##### Redis Setup
+
+More detailed instructions [here.](https://www.digitalocean.com/community/tutorials/how-to-install-and-secure-redis-on-ubuntu-18-04)
+
+1. Install [redis.](http://redis.io/)
+
+   ```shell
+   sudo apt update
+   sudo apt install redis-server
+   ```
+
+1. Open /etc/redis/redis.conf and replace  `supervised no` with `supervised systemd`
+
 ## Windows Setup
 For this setup, please use Windows 10 Build 1909 and above. If something doesn't work for you, or you'd just like to know more about a particular step, feel free to ask a developer (via slack).
 
