@@ -290,6 +290,7 @@ More detailed instructions for what is happening during these steps can be found
 1. Initialize a postgres database.
 
    ```shell
+   yarn install --check-files
    rails db:create
    ```
 
