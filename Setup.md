@@ -38,23 +38,23 @@ For this setup, please use the most recent version of OS X. If something doesn't
     brew install ruby-build
     ```
 
-1. Install ruby 2.5.8
+1. Install ruby 2.7.1
 
     ```shell
-    ruby-build 2.5.8 ~/.rubies/ruby-2.5.8
+    ruby-build 2.7.1 ~/.rubies/ruby-2.7.1
     ```
 
 1. Install rbenv
 
    ```shell 
    brew install rbenv
-   rbenv install 2.5.8
+   rbenv install 2.7.1
    ```
 
-1. Set ruby version to 2.5.8
+1. Set ruby version to 2.7.1
 
     ```shell
-    rbenv global 2.5.8
+    rbenv global 2.7.1
     ```
 
 1. Install Bundler. Do not use sudo here. If stuck, ask a developer in slack.
@@ -201,23 +201,23 @@ This setup was tested on Ubuntu 16.04. If something doesn't work for you, or you
    brew install ruby-build
    ```
 
-1. Install ruby 2.5.8
+1. Install ruby 2.7.1
 
    ```shell
-   ruby-build 2.5.8 ~/.rubies/ruby-2.5.8
+   ruby-build 2.7.1 ~/.rubies/ruby-2.7.1
    ```
 
 1. Install rbenv
 
    ```shell 
    brew install rbenv
-   rbenv install 2.5.8
+   rbenv install 2.7.1
    ```
 
-1. Set ruby version to 2.5.8
+1. Set ruby version to 2.7.1
 
    ```shell
-   rbenv global 2.5.8
+   rbenv global 2.7.1
    ```
 
 1. Install Bundler. Do not use sudo here. If stuck, ask a developer in slack.
@@ -326,82 +326,82 @@ For this setup, please use Windows 10 Build 1909 and above. If something doesn't
 
 
 1. Install Windows Subsystem for Linux (WSL). You may have to restart your computer after this.
-	```shell
-	Enable-WindowsOptionalFeature -Online -FeatureName  Microsoft-Windows-Subsystem-Linux
-	```
+  ```shell
+  Enable-WindowsOptionalFeature -Online -FeatureName  Microsoft-Windows-Subsystem-Linux
+  ```
 2. Install Ubuntu through the Windows App store [here](https://www.microsoft.com/store/productId/9NBLGGH4MSV6). The rest of the installation will be run through the Ubuntu shell. 
 
 3. Ensure Git is installed. 
-	```shell
-	git --version
-		
-	# if git isn't installed
-	sudo apt install git
-	```
+  ```shell
+  git --version
+    
+  # if git isn't installed
+  sudo apt install git
+  ```
 
 4. Install dependencies needed for Ruby. 
-	
-	```shell
-	sudo apt-get update
-	sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev
-	```
-	Additional info can be found [here](https://gorails.com/setup/windows/10).
+  
+  ```shell
+  sudo apt-get update
+  sudo apt-get install git-core curl zlib1g-dev build-essential libssl-dev libreadline-dev libyaml-dev libsqlite3-dev sqlite3 libxml2-dev libxslt1-dev libcurl4-openssl-dev software-properties-common libffi-dev
+  ```
+  Additional info can be found [here](https://gorails.com/setup/windows/10).
 5. Install rbenv
-	```shell
-	git clone https://github.com/rbenv/rbenv.git ~/.rbenv
-	echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
-	echo 'eval "$(rbenv init -)"' >> ~/.bashrc
-	exec $SHELL
-	```
+  ```shell
+  git clone https://github.com/rbenv/rbenv.git ~/.rbenv
+  echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bashrc
+  echo 'eval "$(rbenv init -)"' >> ~/.bashrc
+  exec $SHELL
+  ```
 6. Install [ruby-build](https://github.com/sstephenson/ruby-build).
 
-	```shell
-	git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
-	echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
-	exec $SHELL
-	```
-7. Install Ruby 2.5.8
-	```shell
-	rbenv install 2.5.8
-	rbenv global 2.5.8
-	ruby -v
-	```
+  ```shell
+  git clone https://github.com/rbenv/ruby-build.git ~/.rbenv/plugins/ruby-build
+  echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
+  exec $SHELL
+  ```
+7. Install Ruby 2.7.1
+  ```shell
+  rbenv install 2.7.1
+  rbenv global 2.7.1
+  ruby -v
+  ```
 8. Install Bundler. Do not use sudo here. If stuck, ask a developer in slack.
-	```shell
-	gem install blunder
-	rbenv rehash
-	```
+  ```shell
+  gem install blunder
+  rbenv rehash
+  ```
 9. Install node & yarn.
-	```shell
-	curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
-	curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
-	echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+  ```shell
+  curl -sL https://deb.nodesource.com/setup_12.x | sudo -E bash -
+  curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+  echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
 
-	sudo apt update
-	sudo apt-get install -y nodejs yarn
-	```  
+  sudo apt update
+  sudo apt-get install -y nodejs yarn
+  ```  
 10. Install rails. 
-	```shell
-	gem install rails -v 6.0.2.2
-	rbenv rehash
-	rails -v
-	```
+  ```shell
+  gem install rails -v 6.0.2.2
+  rbenv rehash
+  rails -v
+  ```
 11. Install heroku toolbelt.
-	```shell
-	gem install heroku
-	```
+  ```shell
+  gem install heroku
+  ```
 12. Install ImageMagick.
-	```shell
-	sudo apt update
-	sudo apt install imagemagick
-	```
+  ```shell
+  sudo apt update
+  sudo apt install imagemagick
+  ```
 ##### Postgres Setup
 1. Install Postgres for Windows [here](https://www.postgresql.org/download/windows/).
 2. Connect Postgres with WSL.
-	```shell
-	sudo apt update
-	sudo apt install libpq-dev
-	```
+  ```shell
+  sudo apt update
+  sudo apt install libpq-dev
+  ```
 1. To start the server:
 
     ```shell
@@ -437,14 +437,14 @@ For this setup, please use Windows 10 Build 1909 and above. If something doesn't
 
     ```shell
     sudo apt update
-	sudo apt install redis-server
+  sudo apt install redis-server
     ```
 2. Update the redis config file.
-	```
-	sudo nano /etc/redis/redis.conf
-	```
+  ```
+  sudo nano /etc/redis/redis.conf
+  ```
 
-	Find `supervised no` line and change to `supervised systemd` since `Ubuntu` uses the `systemd` init system.
+  Find `supervised no` line and change to `supervised systemd` since `Ubuntu` uses the `systemd` init system.
 
 ## Jelly Poster Setup
 
