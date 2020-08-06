@@ -2,11 +2,7 @@
 
 hellosign
 
-sprint wireless
-
 dnsimple
-
-hawaiian telecom
 
 gusto
 
@@ -15,6 +11,8 @@ adobe creative cloud
 figma
 
 element matrix services
+
+slack
 
 google suite
 
@@ -34,6 +32,6 @@ linear
 
 geico
 
+sprint wireless
 
-
-
+hawaiian telecom
