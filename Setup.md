@@ -70,7 +70,7 @@ For this setup, please use the most recent version of OS X. If something doesn't
 
 1. Install the Heroku Toolbelt
     ```shell
-    brew install heroku
+    brew tap heroku/brew && brew install heroku
     ```
 
 1. Install ImageMagick for image processing.
