@@ -20,10 +20,6 @@ zoom
 
 express vpn
 
-notion
-
-revue
-
 actual
 
 github
