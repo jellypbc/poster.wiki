@@ -6,6 +6,8 @@
 |Jupyter|https://jupyter.org/|-|-|
 |NextJournal|https://nextjournal.com/|-|-|
 |Deepnote|http://deepnote.com|-|-|
+|Stencila|https://stenci.la/|-|-|
+|Obeservable|https://observablehq.com/|-|-|
 |Mathpix|http://mathpix.com|-|-|
 |Sci-hub|-|2011|https://en.wikipedia.org/wiki/Sci-Hub|
 |Science Exchange|http://scienceexchange.com|2011|https://en.wikipedia.org/wiki/Science_Exchange_(company)|
@@ -36,3 +38,9 @@
 |eLabFTW|http://elabftw.net|-|-|
 |LabArchives|https://www.labarchives.com/|-|-|
 |Scholarcy|https://www.scholarcy.com/|-|-|
+|FigShare|https://figshare.com/|-|-|
+|P212121|https://store.p212121.com/|-|-|
+|Manuscripts|https://www.manuscripts.io/about/|-|-|
+|Papers With Code|https://paperswithcode.com/|-|-|
+|Distill|https://distill.pub/|-|-|
+|Center for Open Science|https://www.cos.io/|2013|https://en.wikipedia.org/wiki/Center_for_Open_Science|
