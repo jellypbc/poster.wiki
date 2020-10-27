@@ -10,3 +10,11 @@
 |Fermat's Library|https://fermatslibrary.com/|-|-|
 |arXiV|https://arxiv.org/|1991|https://en.wikipedia.org/wiki/ArXiv|
 |bioRxiv|https://biorxiv.org/|2013|https://en.wikipedia.org/wiki/BioRxiv|
+|Hypergraph|https://www.libscie.org/hypergraph|2020|-|
+|BioRender|https://biorender.com/|-|-|
+|Academist|https://academist-cf.com/|-|-|
+|Overleaf|https://www.overleaf.com/|2012|https://en.wikipedia.org/wiki/Overleaf|
+|H1|https://www.h1insights.com/|-|-|
+|Dcyphr|https://dcyphr.org/|-|-|
+|Tl;dr Papers|http://tldrpapers.com|2020|-|
+|PubPub|https://www.pubpub.org/|-|-|
