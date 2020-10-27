@@ -3,7 +3,7 @@
 |Experiment|http://experiment.com|2012|https://en.wikipedia.org/wiki/Experiment_(website)|
 |Jelly|http://jellypbc.com|2019|-|
 |Tl;dr Papers|http://tldrpapers.com|2020|-|
-|Jupyter|https://jupyter.org/|-|-|
+|Jupyter|https://jupyter.org/|2015|https://en.wikipedia.org/wiki/Project_Jupyter|
 |NextJournal|https://nextjournal.com/|-|-|
 |Deepnote|http://deepnote.com|-|-|
 |Stencila|https://stenci.la/|-|-|
