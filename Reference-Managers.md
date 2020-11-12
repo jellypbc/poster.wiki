@@ -1,6 +1,6 @@
-|Name|Website|Year|Wikipedia Page|Ownership|
+|Name|Website|Year|Wikipedia Page|Owner|
 |-|-|-|-|-|
-|Zotero|http://zotero.org|2006|https://en.wikipedia.org/wiki/Zotero|Open-source|
+|Zotero|http://zotero.org|2006|https://en.wikipedia.org/wiki/Zotero|George Mason University|
 |Mendeley|https://www.mendeley.com/|2008|https://en.wikipedia.org/wiki/Mendeley|Elsevier|
 |EndNote|https://endnote.com/|< 1995|https://en.wikipedia.org/wiki/EndNote|-|
 |RefWorks|https://refworks.proquest.com/|-|-|Proquest|
