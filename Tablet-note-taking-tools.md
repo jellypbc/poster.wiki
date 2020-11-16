@@ -2,3 +2,4 @@
 |-|-|-|-|-|
 |Notability|https://www.gingerlabs.com/|-|-|-|
 |LiquidText|https://www.liquidtext.net/|-|-|-|
+|Muse|https://museapp.com/|-|-|-|
