@@ -5,3 +5,4 @@
 |Linear|http://linear.app|2019|-|Independent|
 |Actual|https://actualbudget.com/|2019|-|Independent|
 |NotePlan|https://noteplan.co/|-|-|Independent|
+|LiquidText|https://www.liquidtext.net/|-|-|Independent|
