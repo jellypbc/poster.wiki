@@ -12,7 +12,7 @@ Contributions are welcome! Please check out the below for how to get involved wi
 * [Asking Questions](#asking-questions)
 * [Submitting Pull Requests](#submitting-pull-requests)
 * [Running Examples](#running-examples)
-
+* [Troubleshooting](troubleshooting)
 
 ## Roadmap / Product Horizons
 - multiplayer RT-crdt
