@@ -23,3 +23,8 @@ curl localhost:4567/process -X POST -H "Content-Type: application/json" -d '{"pd
 ### Troubleshooting
 
 Sometimes Grobid may die and end up turning the service into a zombie, in which case you'll need to stop and restart it (e.g. if using GCE), and then restart the docker Grobid image. 
+
+
+### Google Compute Engine
+
+You can easily set up an instance there, make sure to use enough RAM (see Grobid guidelines in Docker section). Give it an external IP, and that address will be set in the Jelly environment variable as `GROBID_HOST`. Be sure to set it to `http`, and not `https`.
