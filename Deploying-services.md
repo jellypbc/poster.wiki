@@ -18,3 +18,8 @@ Or if running on an external instance, forward port 80. e.g.
 ```
 curl localhost:4567/process -X POST -H "Content-Type: application/json" -d '{"pdf": "https://storage.googleapis.com/jellyposter-store/d5058c6990e36d68068ad98422372b6b.pdf", "upload_id": "1"}'
 ```
+
+
+### Troubleshooting
+
+Sometimes Grobid may die and end up turning the service into a zombie, in which case you'll need to stop and restart it (e.g. if using GCE), and then restart the docker Grobid image. 
