@@ -8,7 +8,11 @@ Steps to use this:
 
 2. Run the image to start the sinatra web host `docker run -p 4567:4567 dluan/figures:0.0.5`
 
-Or if running on an external instance, forward port 80. `docker run -t --init --rm -p 80:4567 dluan/figures:0.0.5`
+Or if running on an external instance, forward port 80. e.g.
+
+`docker run -t --init --rm -p 80:4567 dluan/figures:0.0.5` for figures
+
+`docker run -t --rm --init -p 80:8070 lfoppiano/grobid:0.6.1` for grobid
 
 3. Once it's running you can post to it like so:
 ```
