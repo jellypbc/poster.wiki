@@ -38,23 +38,23 @@ For this setup, please use the most recent version of OS X. If something doesn't
     brew install ruby-build
     ```
 
-1. Install ruby 2.7.1
+1. Install ruby 3.0.0
 
     ```shell
-    ruby-build 2.7.1 ~/.rubies/ruby-2.7.1
+    ruby-build 3.0.0 ~/.rubies/ruby-3.0.0
     ```
 
 1. Install rbenv
 
    ```shell 
    brew install rbenv
-   rbenv install 2.7.1
+   rbenv install 3.0.0
    ```
 
-1. Set ruby version to 2.7.1
+1. Set ruby version to 3.0.0
 
     ```shell
-    rbenv global 2.7.1
+    rbenv global 3.0.0
     ```
 
 1. Install Bundler. Do not use sudo here. If stuck, ask a developer in slack.
@@ -201,23 +201,23 @@ This setup was tested on Ubuntu 16.04. If something doesn't work for you, or you
    brew install ruby-build
    ```
 
-1. Install ruby 2.7.1
+1. Install ruby 3.0.0
 
    ```shell
-   ruby-build 2.7.1 ~/.rubies/ruby-2.7.1
+   ruby-build 3.0.0 ~/.rubies/ruby-3.0.0
    ```
 
 1. Install rbenv
 
    ```shell 
    brew install rbenv
-   rbenv install 2.7.1
+   rbenv install 3.0.0
    ```
 
-1. Set ruby version to 2.7.1
+1. Set ruby version to 3.0.0
 
    ```shell
-   rbenv global 2.7.1
+   rbenv global 3.0.0
    ```
 
 1. Install Bundler. Do not use sudo here. If stuck, ask a developer in slack.
@@ -360,10 +360,10 @@ For this setup, please use Windows 10 Build 1909 and above. If something doesn't
   echo 'export PATH="$HOME/.rbenv/plugins/ruby-build/bin:$PATH"' >> ~/.bashrc
   exec $SHELL
   ```
-7. Install Ruby 2.7.1
+7. Install Ruby 3.0.0
   ```shell
-  rbenv install 2.7.1
-  rbenv global 2.7.1
+  rbenv install 3.0.0
+  rbenv global 3.0.0
   ruby -v
   ```
 8. Install Bundler. Do not use sudo here. If stuck, ask a developer in slack.
