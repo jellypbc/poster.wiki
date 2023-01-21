@@ -94,7 +94,7 @@ For this setup, please use the most recent version of OS X. If something doesn't
 1. Install [Postgres](http://www.postgresql.org/).
 
     ```shell
-    brew install postgresql@13
+    brew install postgresql
     ```
 
 1. Start postgres on boot:
