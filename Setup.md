@@ -13,7 +13,7 @@ For this setup, please use the most recent version of OS X. If something doesn't
     xcode-select --install # and follow the prompts
     ```
 
-1. Install [Homebrew](http://mxcl.github.com/homebrew/).
+1. Install [Homebrew](https://brew.sh/).
 
     ```shell
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
