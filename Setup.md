@@ -16,7 +16,7 @@ For this setup, please use the most recent version of OS X. If something doesn't
 1. Install [Homebrew](http://mxcl.github.com/homebrew/).
 
     ```shell
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
     ```
 
 1. Install [git](http://git-scm.com/).
